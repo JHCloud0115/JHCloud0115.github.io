@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /_astro/card-
+Disallow: /_astro/u*-cover
 
 Sitemap: https://jhcloud0115.github.io/sitemap.xml
